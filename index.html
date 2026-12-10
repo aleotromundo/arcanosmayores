@@ -162,6 +162,33 @@
   .question-box { border: 1px solid color-mix(in srgb, var(--c) 30%, white 3%); background: color-mix(in srgb, var(--c) 8%, transparent); }
   .question-box .insight-label { color: color-mix(in srgb, var(--c) 75%, white 20%); }
   .shadow-box p, .question-box p { margin: 6px 0 0; color: #d7d8e3; font-size: .9rem; line-height: 1.55; }
+  .immersion { position: relative; isolation: isolate; overflow: hidden; min-height: 500px; margin: 0 auto 10px; max-width: 1360px; border: 1px solid rgba(255,255,255,.1); border-radius: 30px; background: radial-gradient(circle at 50% 45%, rgba(99,72,167,.2), transparent 34%), linear-gradient(145deg, rgba(16,18,40,.78), rgba(5,7,16,.9)); box-shadow: 0 28px 80px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.07); transform-style: preserve-3d; transition: transform .18s ease-out; }
+  #starfield { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .72; z-index: -1; }
+  .immersion-copy { position: absolute; top: 34px; left: 38px; z-index: 2; pointer-events: none; }
+  .eyebrow { color: var(--gold); font-size: .62rem; font-weight: 700; letter-spacing: .2em; }
+  .immersion h2 { margin: 8px 0 4px; font: 400 clamp(1.5rem, 3vw, 2.2rem) var(--serif); }
+  .immersion-copy p { margin: 0; max-width: 300px; color: var(--muted); font-size: .78rem; line-height: 1.5; }
+  .tree-space { position: relative; width: min(90vw, 610px); aspect-ratio: 1.24; margin: auto; top: 22px; transform-style: preserve-3d; transition: transform .2s ease-out; }
+  .tree-glow { position: absolute; width: 42%; aspect-ratio: 1; left: 29%; top: 28%; border-radius: 50%; background: rgba(217,170,86,.14); filter: blur(35px); animation: breathe 5s ease-in-out infinite; }
+  .tree-ring { position: absolute; left: 50%; top: 50%; border: 1px solid rgba(240,200,120,.22); transform: translate(-50%,-50%) rotateX(68deg); border-radius: 50%; box-shadow: 0 0 24px rgba(220,178,102,.09); }
+  .ring-a { width: 74%; height: 42%; animation: orbit 18s linear infinite; }
+  .ring-b { width: 54%; height: 31%; animation: orbit 13s linear reverse infinite; }
+  .ring-c { width: 90%; height: 52%; opacity: .45; animation: orbit 25s linear infinite; }
+  .tree-lines { position: absolute; inset: 15% 22%; opacity: .55; background: linear-gradient(60deg, transparent 49.7%, rgba(240,200,120,.28) 50%, transparent 50.3%), linear-gradient(-60deg, transparent 49.7%, rgba(240,200,120,.28) 50%, transparent 50.3%), linear-gradient(90deg, transparent 49.7%, rgba(240,200,120,.2) 50%, transparent 50.3%), linear-gradient(25deg, transparent 49.7%, rgba(126,211,255,.18) 50%, transparent 50.3%), linear-gradient(-25deg, transparent 49.7%, rgba(126,211,255,.18) 50%, transparent 50.3%); filter: drop-shadow(0 0 6px rgba(240,200,120,.25)); }
+  .sephira { position: absolute; z-index: 2; width: 58px; height: 58px; border: 1px solid rgba(240,200,120,.72); border-radius: 50%; color: var(--gold); background: radial-gradient(circle at 35% 30%, rgba(240,200,120,.32), rgba(27,24,55,.95) 64%); box-shadow: 0 0 0 5px rgba(240,200,120,.035), 0 0 24px rgba(240,200,120,.2), inset 0 1px 3px rgba(255,255,255,.3); transform: translate(-50%,-50%) translateZ(36px); cursor: pointer; font: 1.25rem var(--serif); transition: transform .25s, box-shadow .25s, background .25s; }
+  .sephira:hover, .sephira.active { transform: translate(-50%,-50%) translateZ(80px) scale(1.12); background: radial-gradient(circle at 35% 30%, rgba(240,200,120,.65), rgba(39,27,67,.95) 64%); box-shadow: 0 0 0 8px rgba(240,200,120,.08), 0 0 40px rgba(240,200,120,.65); }
+  .sephira span { display: block; color: var(--muted); font: 500 .48rem var(--sans); letter-spacing: .06em; margin-top: 2px; }
+  .s-kether { left:50%; top:9%; }.s-chokmah {left:24%;top:24%;}.s-binah {left:76%;top:24%;}.s-chesed {left:27%;top:45%;}.s-geburah {left:73%;top:45%;}.s-tiphareth {left:50%;top:47%;}.s-netzach {left:27%;top:68%;}.s-hod {left:73%;top:68%;}.s-yesod {left:50%;top:75%;}.s-malkuth {left:50%;top:94%;}
+  .tree-caption { position: absolute; left: 50%; bottom: -2%; transform: translateX(-50%); color: rgba(240,200,120,.55); font-size: .62rem; letter-spacing: .15em; text-transform: uppercase; white-space: nowrap; }
+  .depth-toggle { position: absolute; right: 24px; bottom: 22px; border: 1px solid var(--line); border-radius: 999px; padding: 9px 13px; background: rgba(255,255,255,.045); color: var(--muted); font: .68rem var(--sans); cursor: pointer; backdrop-filter: blur(8px); transition: color .2s, border-color .2s, background .2s; }
+  .depth-toggle:hover, .depth-toggle[aria-pressed="false"] { color: var(--gold); border-color: rgba(240,200,120,.45); background: rgba(240,200,120,.08); }
+  .card { transform-style: preserve-3d; will-change: transform; }
+  .card .real-card { transform: translateZ(14px); }
+  .card .title, .card .path, .card .num { transform: translateZ(20px); }
+  body.flat-mode .card { transform: none !important; }
+  body.flat-mode .card .real-card, body.flat-mode .card .title, body.flat-mode .card .path, body.flat-mode .card .num { transform: none; }
+  @keyframes orbit { from { transform: translate(-50%,-50%) rotateX(68deg) rotateZ(0deg); } to { transform: translate(-50%,-50%) rotateX(68deg) rotateZ(360deg); } }
+  @keyframes breathe { 0%,100% { opacity: .5; transform: scale(.85); } 50% { opacity: 1; transform: scale(1.14); } }
   @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
   @keyframes riseIn { from { opacity: 0; transform: translateY(18px) scale(.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
   @media (max-width: 620px) {
@@ -177,6 +204,12 @@
     .detail-head { gap: 16px; }
     .detail-art { width: 104px; }
     .insight-grid { grid-template-columns: 1fr; }
+    .immersion { min-height: 430px; border-radius: 22px; margin: 0 12px 10px; }
+    .immersion-copy { top: 23px; left: 22px; }
+    .tree-space { top: 42px; width: 112vw; margin-left: -6vw; }
+    .sephira { width: 45px; height: 45px; font-size: .95rem; }
+    .sephira span { font-size: .38rem; }
+    .depth-toggle { right: 15px; bottom: 14px; font-size: .6rem; }
   }
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; } }
 </style>
@@ -188,6 +221,32 @@
   <div class="tree">כתר · חכמה · בינה · חסד · גבורה · תפארת · נצח · הוד · יסוד · מלכות</div>
   <p>Las veintidós cartas del Tarot leídas a través del Árbol de la Vida. Cada arcano corresponde a una letra del alfabeto hebreo y a un sendero que conecta dos sefirot, según la tradición de la Qabalah hermética (Golden Dawn).</p>
 </header>
+
+<section class="immersion" id="immersion" aria-label="Exploración inmersiva del Árbol de la Vida">
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="immersion-copy">
+    <span class="eyebrow">EXPLORACIÓN INMERSIVA</span>
+    <h2>El Árbol de la Vida</h2>
+    <p>Mueve el cursor o gira el teléfono para atravesar los senderos.</p>
+  </div>
+  <div class="tree-space" id="treeSpace">
+    <div class="tree-glow"></div>
+    <div class="tree-ring ring-a"></div><div class="tree-ring ring-b"></div><div class="tree-ring ring-c"></div>
+    <div class="tree-lines"></div>
+    <button class="sephira s-kether" data-sephira="Kether">כתר<span>Kether</span></button>
+    <button class="sephira s-chokmah" data-sephira="Chokmah">חכמה<span>Chokmah</span></button>
+    <button class="sephira s-binah" data-sephira="Binah">בינה<span>Binah</span></button>
+    <button class="sephira s-chesed" data-sephira="Chesed">חסד<span>Chesed</span></button>
+    <button class="sephira s-geburah" data-sephira="Geburah">גבורה<span>Geburah</span></button>
+    <button class="sephira s-tiphareth" data-sephira="Tiphareth">תפארת<span>Tiphareth</span></button>
+    <button class="sephira s-netzach" data-sephira="Netzach">נצח<span>Netzach</span></button>
+    <button class="sephira s-hod" data-sephira="Hod">הוד<span>Hod</span></button>
+    <button class="sephira s-yesod" data-sephira="Yesod">יסוד<span>Yesod</span></button>
+    <button class="sephira s-malkuth" data-sephira="Malkuth">מלכות<span>Malkuth</span></button>
+    <div class="tree-caption">22 senderos · 10 sefirot</div>
+  </div>
+  <button class="depth-toggle" id="depthToggle" type="button" aria-pressed="true">◉ Profundidad activada</button>
+</section>
 
 <div class="toolbar">
   <input id="search" type="search" aria-label="Buscar entre los arcanos" placeholder="Buscar carta, palabra clave, letra o planeta…">
@@ -528,6 +587,9 @@ function cardImage(c) { return `<img class="real-card" src="${imagePath(c)}" alt
 function cardEl(c) {
   const el = document.createElement("div");
   el.className = "card";
+  el.tabIndex = 0;
+  el.setAttribute("role", "button");
+  el.setAttribute("aria-label", `Abrir ${c.name}`);
   el.style.setProperty("--c", c.color);
   el.innerHTML = `
     <div class="num">${c.n === 0 ? "0" : romanize(c.n)}</div>
@@ -538,6 +600,15 @@ function cardEl(c) {
     <div class="title">${c.name}</div>
     <div class="path">${c.attr}</div>`;
   el.addEventListener("click", () => openDetail(c));
+  el.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openDetail(c); } });
+  el.addEventListener("pointermove", e => {
+    if (document.body.classList.contains("flat-mode")) return;
+    const r = el.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - .5;
+    const y = (e.clientY - r.top) / r.height - .5;
+    el.style.transform = `perspective(900px) rotateX(${(-y * 10).toFixed(2)}deg) rotateY(${(x * 12).toFixed(2)}deg) translateY(-9px)`;
+  });
+  el.addEventListener("pointerleave", () => { el.style.transform = ""; });
   return el;
 }
 
@@ -585,6 +656,42 @@ search.addEventListener("input", e => renderAll(e.target.value));
 document.getElementById("close").addEventListener("click", () => overlay.classList.remove("open"));
 overlay.addEventListener("click", e => { if (e.target === overlay) overlay.classList.remove("open"); });
 document.addEventListener("keydown", e => { if (e.key === "Escape") overlay.classList.remove("open"); });
+
+// Ambient starfield: lightweight canvas, no external dependency.
+const starCanvas = document.getElementById("starfield");
+const starCtx = starCanvas.getContext("2d");
+let stars = [];
+function resizeStars() {
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const r = starCanvas.getBoundingClientRect();
+  starCanvas.width = r.width * dpr; starCanvas.height = r.height * dpr;
+  starCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  stars = Array.from({length: Math.min(90, Math.round(r.width / 10))}, () => ({ x: Math.random()*r.width, y: Math.random()*r.height, r: Math.random()*1.4+.25, a: Math.random()*.7+.15, v: Math.random()*.18+.03 }));
+}
+function animateStars() {
+  const r = starCanvas.getBoundingClientRect(); starCtx.clearRect(0,0,r.width,r.height);
+  for (const star of stars) { star.y -= star.v; if (star.y < -3) star.y = r.height+3; starCtx.fillStyle = `rgba(240,200,120,${star.a})`; starCtx.beginPath(); starCtx.arc(star.x,star.y,star.r,0,Math.PI*2); starCtx.fill(); }
+  requestAnimationFrame(animateStars);
+}
+window.addEventListener("resize", resizeStars); resizeStars(); animateStars();
+
+const immersion = document.getElementById("immersion");
+const treeSpace = document.getElementById("treeSpace");
+immersion.addEventListener("pointermove", e => {
+  if (document.body.classList.contains("flat-mode")) return;
+  const r = immersion.getBoundingClientRect();
+  treeSpace.style.transform = `rotateX(${((e.clientY-r.top)/r.height-.5)*-5}deg) rotateY(${((e.clientX-r.left)/r.width-.5)*7}deg)`;
+});
+immersion.addEventListener("pointerleave", () => { treeSpace.style.transform = ""; });
+document.querySelectorAll(".sephira").forEach(node => node.addEventListener("click", () => {
+  document.querySelectorAll(".sephira").forEach(n => n.classList.remove("active")); node.classList.add("active"); search.value = node.dataset.sephira; renderAll(node.dataset.sephira);
+  document.getElementById("grid").scrollIntoView({behavior:"smooth", block:"start"});
+}));
+document.getElementById("depthToggle").addEventListener("click", e => {
+  const flat = document.body.classList.toggle("flat-mode");
+  e.currentTarget.setAttribute("aria-pressed", String(!flat));
+  e.currentTarget.textContent = flat ? "◇ Profundidad pausada" : "◉ Profundidad activada";
+});
 
 renderAll();
 </script>
