@@ -85,7 +85,7 @@
     background: linear-gradient(180deg, rgba(7,8,18,.95), rgba(7,8,18,.72), transparent);
     backdrop-filter: blur(14px);
   }
-  .toolbar::before { content: "⌕"; position: absolute; margin: 9px 350px 0 0; color: var(--gold-soft); font-size: 1.25rem; pointer-events: none; }
+  .toolbar::before { content: "⌕"; position: absolute; left: max(38px, calc(50% - 260px + 18px)); top: 24px; margin: 0; color: var(--gold-soft); font-size: 1.25rem; line-height: 1; pointer-events: none; z-index: 1; }
   .toolbar input {
     width: min(520px, 100%);
     padding: 14px 18px 14px 44px;
@@ -199,7 +199,6 @@
     .card .art { padding: 8px 7px 5px; }
     .card .title { font-size: .9rem; padding-top: 7px; }
     .card .path { font-size: .59rem; margin-top: 5px; }
-    .toolbar::before { margin-right: 275px; }
     .detail { padding: 28px 21px 28px; border-radius: 21px; }
     .detail-head { gap: 16px; }
     .detail-art { width: 104px; }
