@@ -214,6 +214,30 @@
     .depth-toggle { right: 15px; bottom: 14px; font-size: .6rem; }
   }
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+
+/* Ampliación editorial: lectura accesible, fuentes y arcanos menores */
+.study-nav{max-width:1180px;margin:0 auto 18px;padding:0 24px;display:flex;gap:9px;flex-wrap:wrap;justify-content:center}
+.study-nav a{color:var(--gold);text-decoration:none;border:1px solid var(--line);background:rgba(22,24,47,.72);border-radius:999px;padding:9px 14px;font-size:.82rem}
+.study-nav a:hover{border-color:var(--gold);background:rgba(240,200,120,.09)}
+.editorial{max-width:1120px;margin:34px auto 76px;padding:0 24px}
+.editorial section{scroll-margin-top:90px;margin:28px 0;padding:clamp(22px,4vw,38px);border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,rgba(22,24,47,.88),rgba(10,12,24,.9));box-shadow:0 18px 45px #0003}
+.editorial h2{font:400 clamp(1.55rem,3vw,2.3rem) var(--serif);color:var(--gold);margin:0 0 12px}
+.editorial h3{font-size:.9rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-soft);margin:22px 0 8px}
+.editorial p,.editorial li{color:#d7d8e3;line-height:1.8;font-size:.94rem}
+.editorial .lead{font-size:1.05rem;color:#f0ecdf;max-width:78ch}
+.editorial a{color:#e6c783;text-underline-offset:3px}
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:13px;margin-top:18px}
+.info-tile{padding:16px;border:1px solid var(--line);border-radius:14px;background:#ffffff06}
+.info-tile strong{display:block;color:var(--gold);font-family:var(--serif);font-size:1.08rem;margin-bottom:6px}
+.info-tile p{margin:0;font-size:.86rem}
+.swords-table{width:100%;border-collapse:collapse;margin-top:16px;font-size:.9rem}
+.swords-table th,.swords-table td{text-align:left;vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--line);line-height:1.65}
+.swords-table th{color:var(--gold);font-weight:600}
+.swords-table td:first-child{white-space:nowrap;color:var(--gold-soft);font-weight:700}
+.note{border-left:3px solid var(--gold);padding:12px 16px;background:#f0c8780c;border-radius:0 12px 12px 0;color:#e6e0d2;line-height:1.75;margin:16px 0}
+.sources{font-size:.86rem!important;color:var(--muted)!important}
+@media(max-width:650px){.swords-table{display:block;overflow-x:auto}.editorial{padding:0 14px}.study-nav{padding:0 14px}}
+
 </style>
 </head>
 <body>
@@ -249,6 +273,97 @@
   </div>
   <button class="depth-toggle" id="depthToggle" type="button" aria-pressed="true">◉ Profundidad activada</button>
 </section>
+
+
+<nav class="study-nav" aria-label="Secciones del estudio">
+<a href="#sefirot">Las sefirot</a><a href="#senderos">Los 22 senderos</a><a href="#menores">Arcanos menores</a><a href="#espadas">Cuaderno de Espadas</a><a href="#metodo">Método y fuentes</a>
+</nav>
+<div class="editorial">
+<section id="sefirot">
+<h2>Las diez sefirot: el mapa del Árbol de la Vida</h2>
+<p class="lead">En la Cábala judía, las sefirot son diez emanaciones, atributos o modos de manifestación divina que estructuran la relación entre lo infinito y lo creado. No son simplemente “planetas” ni partes literales de una persona. La lectura psicológica es una interpretación posterior posible, no la definición histórica completa.</p>
+<div class="info-grid">
+<div class="info-tile"><strong>1 · Kether — Corona</strong><p>Origen, unidad y potencial anterior a la diferenciación. En el Árbol ocupa la cima.</p></div>
+<div class="info-tile"><strong>2 · Chokmah — Sabiduría</strong><p>Impulso primordial, energía expansiva y principio dinámico.</p></div>
+<div class="info-tile"><strong>3 · Binah — Entendimiento</strong><p>Recepción, discernimiento y capacidad de dar forma y límite al impulso.</p></div>
+<div class="info-tile"><strong>4 · Chesed — Misericordia</strong><p>Expansión, generosidad, benevolencia y orden constructivo.</p></div>
+<div class="info-tile"><strong>5 · Geburah — Severidad</strong><p>Fuerza, límite, juicio, corrección y capacidad de cortar lo excesivo.</p></div>
+<div class="info-tile"><strong>6 · Tiphareth — Belleza</strong><p>Armonía, centro y equilibrio entre expansión y restricción.</p></div>
+<div class="info-tile"><strong>7 · Netzach — Victoria</strong><p>Persistencia, deseo, afecto, impulso y fuerza de la naturaleza.</p></div>
+<div class="info-tile"><strong>8 · Hod — Esplendor</strong><p>Lenguaje, análisis, clasificación, pensamiento y comunicación.</p></div>
+<div class="info-tile"><strong>9 · Yesod — Fundamento</strong><p>Vínculo, imaginación, patrones y mediación hacia la experiencia concreta.</p></div>
+<div class="info-tile"><strong>10 · Malkuth — Reino</strong><p>Manifestación, mundo material, cuerpo, acción y realidad cotidiana.</p></div>
+</div>
+<div class="note"><strong>Importante:</strong> Da’at suele aparecer como “conocimiento” en ciertos diagramas y escuelas, pero no se cuenta como una de las diez sefirot en el esquema habitual de diez. El Árbol no es un único diagrama inmutable: existen variantes históricas y escuelas distintas.</div>
+</section>
+<section id="senderos">
+<h2>Los 22 senderos y el Tarot</h2>
+<p>La relación entre los 22 triunfos, las 22 letras hebreas y los senderos del Árbol pertenece a la tradición esotérica occidental moderna. Se desarrolló a partir de propuestas ocultistas del siglo XIX y fue sistematizada por la Hermetic Order of the Golden Dawn. No debe confundirse con una enseñanza universal de la Cábala judía clásica.</p>
+<p>En el esquema hermético usado en esta página, cada Arcano Mayor se vincula con una letra y uno de los senderos numerados del 11 al 32. Las atribuciones astrológicas, elementales y planetarias también corresponden a ese marco específico. Hay variantes entre autores y órdenes; por eso las presentamos como una escuela interpretativa identificable, no como hechos indiscutibles.</p>
+<div class="info-grid">
+<div class="info-tile"><strong>3 letras madres</strong><p>Aleph (Aire), Mem (Agua) y Shin (Fuego), según el simbolismo del Sefer Yetzirah reinterpretado en la tradición hermética.</p></div>
+<div class="info-tile"><strong>7 letras dobles</strong><p>Se asocian en el sistema hermético con los siete planetas tradicionales.</p></div>
+<div class="info-tile"><strong>12 letras simples</strong><p>Se relacionan con los doce signos zodiacales.</p></div>
+</div>
+<p>La numeración de Fuerza y Justicia en Rider–Waite–Smith (VIII y XI) difiere de la de otros mazos, como el Tarot de Marsella. Esta inversión responde a las correspondencias astrológicas que Waite y su entorno esotérico quisieron expresar.</p>
+</section>
+<section id="menores">
+<h2>Los 56 Arcanos Menores</h2>
+<p class="lead">Los Arcanos Menores llevan el lenguaje simbólico a situaciones, decisiones, vínculos y procesos cotidianos. Son cuatro palos de catorce cartas: diez cartas numeradas y cuatro figuras (Sota, Caballero, Reina y Rey).</p>
+<div class="info-grid">
+<div class="info-tile"><strong>♠ Espadas · Aire</strong><p>Pensamiento, palabra, discernimiento, verdad, conflicto y consecuencias de las ideas.</p></div>
+<div class="info-tile"><strong>♥ Copas · Agua</strong><p>Emoción, vínculos, sensibilidad, imaginación, deseo afectivo y receptividad.</p></div>
+<div class="info-tile"><strong>♣ Bastos · Fuego</strong><p>Voluntad, energía, creatividad, iniciativa, impulso y desarrollo de proyectos.</p></div>
+<div class="info-tile"><strong>♦ Oros · Tierra</strong><p>Cuerpo, recursos, trabajo, aprendizaje práctico, estabilidad y mundo material.</p></div>
+</div>
+<h3>Cómo leer la secuencia numérica</h3>
+<p>El As presenta la potencia inicial del palo; el Dos introduce relación o polaridad; el Tres produce desarrollo; el Cuatro estabiliza; el Cinco tensiona; el Seis reorganiza o armoniza; el Siete pone a prueba la estrategia; el Ocho intensifica y estructura; el Nueve lleva el proceso a un umbral; el Diez muestra culminación, saturación o consecuencia. Es una guía de lectura, no una regla rígida: el sentido concreto depende de la imagen, el palo, la posición y las cartas vecinas.</p>
+<h3>Las cuatro figuras</h3>
+<p>Las figuras pueden leerse como personas, actitudes, niveles de madurez o modos de ejercer la energía del palo. La Sota explora y aprende; el Caballero moviliza y lleva la energía a la acción; la Reina interioriza, contiene y domina el mundo propio del palo; el Rey organiza, dirige y expresa esa energía hacia afuera. Las escuelas difieren en sus matices.</p>
+<p>Esta sección será el índice general para desarrollar las 56 fichas. El primer cuaderno completo en construcción es el de Espadas.</p>
+</section>
+<section id="espadas">
+<h2>Cuaderno de estudio · El ciclo de Espadas</h2>
+<p class="lead">Nuestro recorrido interpreta Espadas como el nacimiento y desarrollo del intelecto: una herramienta capaz de abrir caminos, distinguir, defender y comprender, pero también de herir, dividir y convertirse en una prisión cuando el pensamiento pierde flexibilidad.</p>
+<div class="note"><strong>Idea central del recorrido:</strong> la inteligencia puede ser instrumento de libertad; cuando se absolutiza o se vuelve contra quien piensa, puede transformarse en una estructura que lo encierra.</div>
+<table class="swords-table">
+<thead><tr><th>Carta</th><th>Lectura del proceso</th><th>Clave para recordar</th></tr></thead>
+<tbody>
+<tr><td>As de Espadas</td><td>Nace el intelecto: aparece una herramienta nueva para nombrar, cortar la confusión y comprender.</td><td>La mente despierta.</td></tr>
+<tr><td>Dos de Espadas</td><td>La conciencia descubre la dualidad. Pensar implica comparar, elegir y reconocer que existen fuerzas en tensión.</td><td>La dualidad abre el conflicto.</td></tr>
+<tr><td>Tres de Espadas</td><td>La diferencia se vuelve conflicto y dolor. La claridad mental puede revelar verdades que hieren.</td><td>El pensamiento también duele.</td></tr>
+<tr><td>Cuatro de Espadas</td><td>Después del conflicto hace falta detenerse. El descanso no es derrota: permite recomponer la estructura mental antes de seguir.</td><td>Parar para no quebrarse.</td></tr>
+<tr><td>Cinco de Espadas</td><td>La inteligencia puede convertirse en competencia y abuso: ganar una discusión no equivale a actuar bien ni a construir algo valioso.</td><td>¿De qué sirve vencer así?</td></tr>
+<tr><td>Seis de Espadas</td><td>Retirada y transición. No se borra lo vivido: se lleva el aprendizaje, pero se abandona el escenario que ya no permite avanzar.</td><td>Partir con lo aprendido.</td></tr>
+<tr><td>Siete de Espadas</td><td>La mente desarrolla estrategia, astucia y pensamiento lateral. La habilidad puede resolver una situación o deslizarse hacia el engaño.</td><td>La inteligencia busca una salida.</td></tr>
+<tr><td>Ocho de Espadas</td><td>La persona se percibe encerrada por sus propios pensamientos. En nuestra lectura, la venda también representa la confianza perdida: necesita reconocer que conserva inteligencia y capacidad de actuar, y que puede empezar por quitarse la venda.</td><td>La prisión no agota las posibilidades.</td></tr>
+<tr><td>Nueve de Espadas</td><td>La mente llega saturada: demasiados pensamientos, demasiados filos y demasiados puntos de vista que se vuelven conflictos internos. El exceso de análisis deja de aclarar y empieza a atormentar.</td><td>Pensar sin descanso se vuelve carga.</td></tr>
+<tr><td>Diez de Espadas</td><td>La culminación extrema del ciclo. En nuestra interpretación, el personaje ha seguido cargando las diez espadas: no modificó el patrón mental que lo llevó al límite. La caída vuelve visible que esa forma de pensar ya no puede continuar. Es una muerte simbólica de una estructura, no una predicción literal.</td><td>Cuando no cambia el pensamiento, el ciclo exige un final.</td></tr>
+</tbody></table>
+<h3>¿Y después del Diez?</h3>
+<p>El Diez cierra la secuencia numerada del palo; no significa que el Tarot se termine. Después vienen las figuras: Sota, Caballero, Reina y Rey. Podemos estudiarlas como una segunda etapa: no un “once” que continúa contando, sino nuevas maneras de aprender, poner en movimiento, integrar y gobernar la energía de Espadas. El As siguiente puede leerse como un nuevo comienzo, ahora con la experiencia del ciclo anterior.</p>
+<div class="note">La frase que resume nuestra lectura del Diez: <em>el personaje tenía que morir como personaje de ese ciclo</em>. Lo que termina es una forma agotada de pensar y vivir; la posibilidad de empezar de nuevo queda abierta.</div>
+</section>
+<section id="metodo">
+<h2>Cómo construimos este estudio</h2>
+<p>Para que el material sea sólido y honesto, distinguimos cuatro capas en cada carta:</p>
+<ol>
+<li><strong>La imagen:</strong> observar primero lo que realmente aparece en la ilustración de Pamela Colman Smith: postura, objetos, paisaje, dirección de las miradas, colores y composición.</li>
+<li><strong>La fuente histórica:</strong> consultar a A. E. Waite y <em>The Pictorial Key to the Tarot</em> (1910), además de documentación histórica del mazo.</li>
+<li><strong>La tradición esotérica:</strong> indicar por separado las atribuciones de Golden Dawn y otras correspondencias, señalando cuando existen diferencias entre escuelas.</li>
+<li><strong>Nuestra interpretación:</strong> conservar las hipótesis, metáforas, preguntas y conclusiones desarrolladas en conversación. No presentarlas como citas de Waite ni como doctrina tradicional.</li>
+</ol>
+<h3>Fuentes y lecturas para contrastar</h3>
+<ul>
+<li><a href="https://www.gutenberg.org/ebooks/435" target="_blank" rel="noopener">A. E. Waite, The Pictorial Key to the Tarot</a> — fuente primaria para las explicaciones de Waite (1910).</li>
+<li><a href="https://www.themorgan.org/exhibitions/online/tarot/13" target="_blank" rel="noopener">The Morgan Library & Museum: Pamela Colman Smith</a> — contexto biográfico y artístico de la ilustradora.</li>
+<li><a href="https://academic.oup.com/book/5515/chapter-abstract/148437668" target="_blank" rel="noopener">Oxford Academic: Medieval Precursors</a> — contexto del desarrollo moderno de las asociaciones entre Tarot y Cábala.</li>
+<li><a href="https://academic.oup.com/book/1782/chapter-abstract/141450127" target="_blank" rel="noopener">Pinchas Giller, A Note on the Sefirot</a> — introducción académica a las sefirot en la mística judía.</li>
+<li><a href="https://www.jewishencyclopedia.com/articles/13387-sefirot-the-ten.html" target="_blank" rel="noopener">Jewish Encyclopedia: Sefirot, the Ten</a> — panorama histórico del concepto.</li>
+</ul>
+<p class="sources">Las asociaciones Tarot–senderos son una construcción de la tradición ocultista occidental moderna inspirada en la Cábala; no son prueba de que el Tarot forme parte de la Cábala judía tradicional. Las interpretaciones psicológicas y narrativas aquí desarrolladas se ofrecen como herramientas de reflexión simbólica, no como diagnóstico ni predicción científica.</p>
+</section>
+</div>
 
 <div class="toolbar">
   <input id="search" type="search" aria-label="Buscar entre los arcanos" placeholder="Buscar carta, palabra clave, letra o planeta…">
