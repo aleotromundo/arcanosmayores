@@ -238,6 +238,24 @@
 .sources{font-size:.86rem!important;color:var(--muted)!important}
 @media(max-width:650px){.swords-table{display:block;overflow-x:auto}.editorial{padding:0 14px}.study-nav{padding:0 14px}}
 
+
+/* Archivo visual de alta resolución y zoom */
+.court-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:22px 0}
+.court-card{border:1px solid var(--line);border-radius:17px;padding:14px;background:#ffffff05}
+.court-card h4{font:1.2rem var(--serif);color:var(--gold);margin:0 0 10px}
+.court-card img{display:block;width:100%;height:310px;object-fit:contain;object-position:center;background:#090a13;border-radius:10px;cursor:zoom-in}
+.court-card p{font-size:.88rem;line-height:1.75;color:#d7d8e3;margin:12px 0 0}
+.court-card .reading-label{display:block;color:var(--gold-soft);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;margin:14px 0 5px}
+.court-card .source-link{font-size:.76rem;color:var(--gold-soft);display:inline-block;margin-top:10px}
+.zoom-overlay{display:none;position:fixed;inset:0;z-index:30;background:rgba(0,0,0,.96);align-items:center;justify-content:center;padding:12px}
+.zoom-overlay.open{display:flex}
+.zoom-stage{width:100%;height:100%;overflow:auto;display:flex;align-items:center;justify-content:center}
+.zoom-stage img{display:block;max-width:96vw;max-height:94vh;width:auto;height:auto;object-fit:contain;cursor:zoom-in;transition:width .18s ease}
+.zoom-stage img.zoomed{max-width:none;max-height:none;width:min(1300px,160vw);height:auto;cursor:zoom-out}
+.zoom-close{position:fixed;top:14px;right:14px;z-index:2;border:1px solid #ffffff55;background:#171827;color:white;border-radius:50%;width:42px;height:42px;font-size:1.5rem;cursor:pointer}
+.zoom-help{position:fixed;bottom:12px;left:0;right:0;text-align:center;color:#ffffffa8;font-size:.75rem;pointer-events:none}
+.card .real-card{cursor:zoom-in}
+
 </style>
 </head>
 <body>
@@ -341,9 +359,57 @@
 <tr><td>Nueve de Espadas</td><td>La mente llega saturada: demasiados pensamientos, demasiados filos y demasiados puntos de vista que se vuelven conflictos internos. El exceso de análisis deja de aclarar y empieza a atormentar.</td><td>Pensar sin descanso se vuelve carga.</td></tr>
 <tr><td>Diez de Espadas</td><td>La culminación extrema del ciclo. En nuestra interpretación, el personaje ha seguido cargando las diez espadas: no modificó el patrón mental que lo llevó al límite. La caída vuelve visible que esa forma de pensar ya no puede continuar. Es una muerte simbólica de una estructura, no una predicción literal.</td><td>Cuando no cambia el pensamiento, el ciclo exige un final.</td></tr>
 </tbody></table>
-<h3>¿Y después del Diez?</h3>
-<p>El Diez cierra la secuencia numerada del palo; no significa que el Tarot se termine. Después vienen las figuras: Sota, Caballero, Reina y Rey. Podemos estudiarlas como una segunda etapa: no un “once” que continúa contando, sino nuevas maneras de aprender, poner en movimiento, integrar y gobernar la energía de Espadas. La Sota puede entenderse como un segundo As: un nuevo comienzo del intelecto, pero ya no desde la inocencia inicial, sino después de haber atravesado el primer ciclo y sus consecuencias.</p>
-<div class="note">La frase que resume nuestra lectura del Diez: <em>el personaje tenía que morir como personaje de ese ciclo</em>. Lo que termina es una forma agotada de pensar y vivir; la posibilidad de empezar de nuevo queda abierta.</div>
+
+<h3>Las figuras no son un apéndice: son otra forma de inteligencia</h3>
+<p>En el recorrido que construimos, el Diez no deja al palo sin continuación. Cierra el ciclo de las diez cartas numeradas, pero las figuras abren otra dimensión: ya no estamos viendo solamente cómo nace, se desarrolla y llega al límite una forma de pensamiento. Ahora observamos qué clase de inteligencia queda después de haber atravesado esa experiencia y cómo se relaciona con el instinto, el movimiento, la protección y la sabiduría.</p>
+<p>Por eso la Sota no es simplemente “la carta número once”. La pensamos como un segundo comienzo, un segundo As: no vuelve al punto cero, porque trae consigo lo aprendido en el ciclo anterior.</p>
+<div class="court-grid">
+<article class="court-card">
+<h4>Sota / Paje de Espadas · El segundo comienzo</h4>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Page_of_Swords_(Rider-Waite_Smith_tarot_deck).png" alt="Sota de Espadas, Rider–Waite–Smith" loading="lazy" data-zoom="true">
+<span class="reading-label">Nuestra lectura</span>
+<p>La Sota inaugura una inteligencia distinta. Después de los diez pasos del pensamiento racional, aparece una forma de conocer más espontánea, intuitiva y despierta. La intuición no es ignorancia ni una ocurrencia sin fundamento: la entendemos como el “alma animal”, el instinto unido a la experiencia. Es una inteligencia que ya atravesó el aprendizaje, pero que no necesita convertir cada cosa en un razonamiento interminable para percibir.</p>
+<p>Por eso la Sota puede ser un segundo As. El primer As puso la espada en manos del caminante y abrió el mundo del intelecto. Esta Sota vuelve a empezar, pero ya no es el mismo caminante: ahora puede apoyarse en lo vivido. La espontaneidad que aparece después del Diez no tiene por qué ser ingenua; puede ser una inteligencia más integrada, capaz de escuchar también al instinto.</p>
+<span class="reading-label">Punto que queda abierto para seguir observando</span>
+<p>La lectura de la Sota está recuperada aquí como idea conceptual. No voy a inventar detalles de su postura, el paisaje o la posición de la espada que no tengo confirmados en nuestras notas.</p>
+<a class="source-link" href="https://commons.wikimedia.org/wiki/File:Page_of_Swords_(Rider-Waite_Smith_tarot_deck).png" target="_blank" rel="noopener">Ver escaneo original en Wikimedia Commons · 2100 × 3600</a>
+</article>
+<article class="court-card">
+<h4>Caballero de Espadas · La inteligencia desbocada</h4>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Knight_of_Swords_(Rider-Waite_Smith_tarot_deck).png" alt="Caballero de Espadas, Rider–Waite–Smith" loading="lazy" data-zoom="true">
+<span class="reading-label">Nuestra lectura de la escena</span>
+<p>Acá aparece una energía muy distinta de la Sota. Lo describiste como un caballero rabioso, lanzado hacia adelante contra el viento y contra todo. El personaje parece decidido a avanzar cueste lo que cueste; está tan tomado por su impulso que ya no parece medir qué está haciendo ni qué consecuencias tiene su avance.</p>
+<p>La observación más potente fue la diferencia entre el jinete y el caballo. El caballo parece más asustado que él y, sin embargo, es el que está sufriendo las espuelas, que describiste como espinas. El animal parece intentar frenarlo; en sus ojos casi aparece una pregunta: “¿Qué hacés?”. Para nuestra lectura, el caballo representa una verdad más inmediata, la naturaleza o el instinto que el jinete dejó de escuchar.</p>
+<p>El caballero está ciego ante esa advertencia. Sólo quiere avanzar y ganar. Ahí aparece una distinción ética importante que marcaste: defenderse y poner límites es necesario; atacar desmedidamente es otra cosa. La espada puede servir para proteger y discernir, pero cuando el intelecto se vuelve agresión, la fuerza deja de estar al servicio de la comprensión.</p>
+<span class="reading-label">La transformación respecto del caminante anterior</span>
+<p>Lo describiste como si aquel héroe que antes podía mantenerse plantado y firme se hubiera vuelto odioso: ya no está usando la inteligencia para comprender, sino que quedó capturado por la necesidad de imponerse. La velocidad no equivale a lucidez; avanzar más rápido no significa avanzar mejor.</p>
+<a class="source-link" href="https://commons.wikimedia.org/wiki/File:Knight_of_Swords_(Rider-Waite_Smith_tarot_deck).png" target="_blank" rel="noopener">Ver escaneo original en Wikimedia Commons · 2100 × 3600</a>
+</article>
+<article class="court-card">
+<h4>Reina de Espadas · La lucidez que protege</h4>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Queen_of_Swords_(Rider-Waite_Smith_tarot_deck).png" alt="Reina de Espadas, Rider–Waite–Smith" loading="lazy" data-zoom="true">
+<span class="reading-label">Nuestra lectura de la figura</span>
+<p>La describiste como una mujer “filosa”: firme en el pensamiento, capaz de ver más allá, cortar lo que necesita ser cortado y permanecer atenta. No es una figura completamente descansada ni confiada; conserva la vigilancia. Su claridad no equivale a estar en paz. La espada sigue siendo una herramienta activa y la atención no se abandona.</p>
+<p>En tu lectura, la Reina cubre un frente concreto: el reino material, el cuerpo, el territorio y la defensa de lo que existe en el mundo físico. Su inteligencia no se queda en una idea elevada; sabe que hay cosas que proteger, límites que sostener y condiciones materiales que atender. Es una lucidez que vigila y actúa en el terreno real.</p>
+<span class="reading-label">Lo que no conviene simplificar</span>
+<p>No la reducimos a “frialdad” ni a una mujer que corta vínculos. La cualidad filosa puede ser discernimiento y firmeza. Pero su vigilancia también deja abierta una tensión: todavía no está del todo en paz, todavía no confía plenamente o no puede bajar la guardia.</p>
+<a class="source-link" href="https://commons.wikimedia.org/wiki/File:Queen_of_Swords_(Rider-Waite_Smith_tarot_deck).png" target="_blank" rel="noopener">Ver escaneo original en Wikimedia Commons · 2100 × 3600</a>
+</article>
+<article class="court-card">
+<h4>Rey de Espadas · La inteligencia en conexión</h4>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/King_of_Swords_(Rider-Waite_Smith_tarot_deck).png" alt="Rey de Espadas, Rider–Waite–Smith" loading="lazy" data-zoom="true">
+<span class="reading-label">Nuestra lectura de los colores</span>
+<p>Tu observación central fue la continuidad del celeste: el cielo, la espada y la ropa del Rey parecen pertenecer a una misma gama. No lo leíste como un detalle decorativo, sino como una señal de conexión. El Rey aparece más unido al todo, a la sabiduría y a lo divino; no transmite la misma actitud defensiva de la Reina. Lo describiste como más sumiso en el sentido de estar conectado y receptivo, no de imponerse.</p>
+<p>En tu interpretación, el Rey cubre el otro frente: el intelecto, la sabiduría y aquello que todavía no se revela. La espada deja de ser sólo una defensa inmediata y se relaciona con una comprensión más amplia. Su autoridad no nace únicamente de vigilar el territorio, sino de estar conectado con un orden que lo excede.</p>
+<span class="reading-label">Una lectura de complementariedad</span>
+<p>La Reina y el Rey no se oponen ni forman una jerarquía. Cubren aspectos distintos que se necesitan. La Reina atiende lo material, el cuerpo, la protección y la acción concreta; el Rey atiende el pensamiento, la sabiduría y la conexión con lo que no se ve todavía. Una inteligencia que sólo mira hacia arriba puede descuidar el cuerpo y las condiciones materiales. Una acción concentrada sólo en defender lo material puede perder la paciencia, la planificación y la comprensión que la orientan.</p>
+</article>
+</div>
+<h3>La síntesis: dos funciones internas que se equilibran</h3>
+<p>Dejaste explícito que lo masculino y lo femenino no deben entenderse como una clasificación de hombres y mujeres. Son energías o funciones internas, complementarias y presentes en cualquier persona. No se trata de asignar la Reina a las mujeres y el Rey a los hombres, ni de convertir una función en superior a la otra.</p>
+<p>La sabiduría necesita cuidado material: cuerpo, alimento, seguridad, territorio y acción. Y la acción material necesita pensamiento, paciencia, comprensión y planes. Si una de esas dimensiones se separa de la otra, el equilibrio se pierde. La inteligencia se completa cuando puede pensar y cuidar, comprender y actuar, proteger y escuchar.</p>
+<div class="note"><strong>La idea que reúne a las cuatro figuras:</strong> después del ciclo de Espadas, la inteligencia necesita recuperar el instinto (Sota), no quedar secuestrada por la agresividad (Caballero), aprender a proteger lo concreto con lucidez (Reina) y conectar esa lucidez con una sabiduría más amplia (Rey).</div>
+<p class="sources">Estas cuatro lecturas se conservan como interpretaciones personales desarrolladas en nuestra conversación. No son significados atribuidos a Waite ni afirmaciones tradicionales universales. Las observaciones visuales se distinguen de las conclusiones que construimos a partir de ellas.</p>
 </section>
 <section id="metodo">
 <h2>Cómo construimos este estudio</h2>
@@ -373,6 +439,7 @@
 <main class="grid" id="grid"></main>
 <div class="credit">Imágenes: baraja Rider–Waite original (1909/1910), ilustraciones de Pamela Colman Smith y Arthur Edward Waite, dominio público. Fuente: <a href="https://commons.wikimedia.org/wiki/File:Rider-Waite_Major_Arcana_full.png" target="_blank" rel="noopener">Wikimedia Commons</a>.</div>
 
+<div class="zoom-overlay" id="zoomOverlay" aria-label="Imagen ampliada"><button class="zoom-close" id="zoomClose" aria-label="Cerrar ampliación">×</button><div class="zoom-stage" id="zoomStage"><img id="zoomImage" alt=""></div><div class="zoom-help">Tocá la imagen para ampliar · Deslizá para recorrer los detalles</div></div>
 <div class="overlay" id="overlay">
   <div class="detail" id="detail">
     <button class="close" id="close" aria-label="Cerrar">×</button>
@@ -695,12 +762,16 @@ function romanize(n) {
   return out;
 }
 
-function imagePath(c) {
-  const names = ["00_Fool.png","01_Magician.png","02_High_Priestess.png","03_Empress.png","04_Emperor.png","05_Hierophant.png","06_Lovers.png","07_Chariot.png","08_Strength.png","09_Hermit.png","10_Wheel_of_Fortune.png","11_Justice.png","12_Hanged_Man.png","13_Death.png","14_Temperance.png","15_Devil.png","16_The_Tower.png","17_Star.png","18_Moon.png","19_Sun.png","20_Judgement.png","21_World.png"];
-  return `tarot-public-domain/${names[c.n]}`;
+function highResCardTitle(c) {
+  const titles = ["The Fool","The Magician","The High Priestess","The Empress","The Emperor","The Hierophant","The Lovers","The Chariot","Strength","The Hermit","Wheel of Fortune","Justice","The Hanged Man","Death","Temperance","The Devil","The Tower","The Star","The Moon","The Sun","Judgement","The World"];
+  return titles[c.n] + " (Rider-Waite Smith tarot deck).png";
+}
+function imagePath(c, full = false) {
+  const title = encodeURIComponent(highResCardTitle(c)).replace(/%20/g, "_");
+  return "https://commons.wikimedia.org/wiki/Special:FilePath/" + title + (full ? "" : "?width=650");
 }
 function svg(c) { return `<svg viewBox="0 0 100 100" aria-hidden="true">${SYMBOLS[c.sym]}</svg>`; }
-function cardImage(c) { return `<img class="real-card" src="${imagePath(c)}" alt="${c.name}, arcano mayor ${c.n === 0 ? "0" : romanize(c.n)} de la baraja Rider–Waite" loading="lazy">`; }
+function cardImage(c) { return `<img class="real-card" src="${imagePath(c)}" alt="${c.name}, arcano mayor ${c.n === 0 ? "0" : romanize(c.n)} de la baraja Rider–Waite" loading="lazy" onerror="this.onerror=null;this.src='tarot-public-domain/${["00_Fool.png","01_Magician.png","02_High_Priestess.png","03_Empress.png","04_Emperor.png","05_Hierophant.png","06_Lovers.png","07_Chariot.png","08_Strength.png","09_Hermit.png","10_Wheel_of_Fortune.png","11_Justice.png","12_Hanged_Man.png","13_Death.png","14_Temperance.png","15_Devil.png","16_The_Tower.png","17_Star.png","18_Moon.png","19_Sun.png","20_Judgement.png","21_World.png"][c.n]}'">`; }
 
 function cardEl(c) {
   const el = document.createElement("div");
@@ -758,8 +829,27 @@ function openDetail(c) {
     <div class="qabalah">${c.qab}</div>`;
   overlay.classList.add("open");
   detailContent.parentElement.scrollTop = 0;
+  const detailImage = detailContent.querySelector(".detail-art img");
+  if (detailImage) detailImage.src = imagePath(c, true);
+  if (detailImage) detailImage.addEventListener("click", () => openZoom(detailImage.src, c.name));
 }
 
+function openZoom(src, label) {
+  const z = document.getElementById("zoomOverlay");
+  const img = document.getElementById("zoomImage");
+  img.src = src; img.alt = label || "Carta de Tarot ampliada"; img.classList.remove("zoomed");
+  document.getElementById("zoomStage").scrollTop = 0;
+  document.getElementById("zoomStage").scrollLeft = 0;
+  z.classList.add("open");
+}
+document.getElementById("zoomClose").addEventListener("click", () => document.getElementById("zoomOverlay").classList.remove("open"));
+document.getElementById("zoomOverlay").addEventListener("click", e => { if (e.target.id === "zoomOverlay") e.currentTarget.classList.remove("open"); });
+document.getElementById("zoomImage").addEventListener("click", e => e.currentTarget.classList.toggle("zoomed"));
+document.addEventListener("keydown", e => { if (e.key === "Escape") document.getElementById("zoomOverlay").classList.remove("open"); });
+document.addEventListener("click", e => {
+  const img = e.target.closest(".court-card img[data-zoom]");
+  if (img) openZoom(img.src, img.alt);
+});
 function renderAll(filter = "") {
   grid.innerHTML = "";
   const f = filter.trim().toLowerCase();
